@@ -89,6 +89,7 @@ body {
   color: #323643;
   font-family: "Montserrat";
   font-size: 36px;
+  text-transform: capitalize;
 }
 
 .section__p {
