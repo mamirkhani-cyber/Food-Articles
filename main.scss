@@ -1,0 +1,162 @@
+// Variables
+$color-yellow: #fff104;
+$color-yellow-light: #fdf453fe;
+$color-sky-blue: #bbc1f8;
+$color-bone-white: #fff;
+$color-gray-dark: #323643;
+$color-gray-light: #32364366;
+
+$text-12: 12px;
+$text-14: 14px;
+$text-16: 16px;
+$text-18: 18px;
+$text-20: 20px;
+$text-36: 36px;
+$text-40: 40px;
+$text-44: 44px;
+
+$rounded-3: 3px;
+$rounded-20: 20px;
+$rounded-full: 999px;
+
+*,
+*::after,
+*::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  transition: all 300ms ease;
+  scroll-behavior: smooth;
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: $color-sky-blue;
+  cursor: pointer;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background-color: $color-yellow;
+}
+
+*::-webkit-scrollbar-track {
+  background: $color-gray-light;
+  cursor: pointer;
+}
+
+*::selection {
+  color: $color-bone-white;
+  background-color: $color-yellow;
+}
+
+*:focus {
+  box-shadow: 0 0 0 2px $color-gray-dark;
+  outline: none;
+}
+
+body {
+  font-family: "Poppins";
+}
+
+%display-base {
+  display: grid;
+}
+
+.section {
+  @extend %display-base;
+  grid-template-columns: 600px 1fr;
+  grid-template-rows: 100dvh;
+}
+
+.section__content {
+  @extend %display-base;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.section__icon {
+  width: 110px;
+}
+
+.section__article {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 20px 60px;
+}
+
+%img-width {
+  width: 100%;
+}
+
+.section__img {
+  @extend %img-width;
+  max-height: 100%;
+  object-position: 0 80%;
+  object-fit: cover;
+}
+
+.section__pic {
+  @extend %img-width;
+  border-radius: $rounded-3;
+}
+
+%grid-coloumn {
+  grid-column: 1/-1;
+}
+
+.section__h1 {
+  @extend %grid-coloumn;
+  color: $color-gray-dark;
+  font-family: "Montserrat";
+  font-size: $text-36;
+}
+
+.section__p {
+  @extend %grid-coloumn;
+  color: $color-gray-light;
+  font-size: $text-14;
+  width: 765px;
+}
+
+.section__btns {
+  display: flex;
+  gap: 20px;
+  align-self: flex-end;
+}
+
+%section__btn {
+  display: grid;
+  align-content: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: $rounded-full;
+  cursor: pointer;
+}
+
+.section__btn--outline {
+  @extend %section__btn;
+  border: 1px solid #3236434d;
+  background-color: transparent;
+  &:hover {
+    background-color: $color-yellow;
+    border: transparent;
+  }
+}
+
+.section__btn--primary {
+  @extend %section__btn;
+  background-color: $color-gray-dark;
+  border: transparent;
+
+  &:hover {
+    background-color: $color-sky-blue;
+    border: transparent;
+  }
+}

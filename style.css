@@ -1,0 +1,134 @@
+*,
+*::after,
+*::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  transition: all 300ms ease;
+  scroll-behavior: smooth;
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: #bbc1f8;
+  cursor: pointer;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background-color: #fff104;
+}
+
+*::-webkit-scrollbar-track {
+  background: rgba(50, 54, 67, 0.4);
+  cursor: pointer;
+}
+
+*::selection {
+  color: #fff;
+  background-color: #fff104;
+}
+
+*:focus {
+  box-shadow: 0 0 0 2px #323643;
+  outline: none;
+}
+
+body {
+  font-family: "Poppins";
+}
+
+.section__content, .section {
+  display: grid;
+}
+
+.section {
+  grid-template-columns: 600px 1fr;
+  grid-template-rows: 100dvh;
+}
+
+.section__content {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.section__icon {
+  width: 110px;
+}
+
+.section__article {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 20px 60px;
+}
+
+.section__pic, .section__img {
+  width: 100%;
+}
+
+.section__img {
+  max-height: 100%;
+  object-position: 0 80%;
+  object-fit: cover;
+}
+
+.section__pic {
+  border-radius: 3px;
+}
+
+.section__p, .section__h1 {
+  grid-column: 1/-1;
+}
+
+.section__h1 {
+  color: #323643;
+  font-family: "Montserrat";
+  font-size: 36px;
+}
+
+.section__p {
+  color: rgba(50, 54, 67, 0.4);
+  font-size: 14px;
+  width: 765px;
+}
+
+.section__btns {
+  display: flex;
+  gap: 20px;
+  align-self: flex-end;
+}
+
+.section__btn--primary, .section__btn--outline {
+  display: grid;
+  align-content: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.section__btn--outline {
+  border: 1px solid rgba(50, 54, 67, 0.3019607843);
+  background-color: transparent;
+}
+.section__btn--outline:hover {
+  background-color: #fff104;
+  border: transparent;
+}
+
+.section__btn--primary {
+  background-color: #323643;
+  border: transparent;
+}
+.section__btn--primary:hover {
+  background-color: #bbc1f8;
+  border: transparent;
+}
+
+/*# sourceMappingURL=style.css.map */
